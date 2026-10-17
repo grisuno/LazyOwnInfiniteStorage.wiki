@@ -21,6 +21,7 @@
 - [KB_misc](Agent-KB_misc)
 - [KB_root](Agent-KB_root)
 - [KB_tests](Agent-KB_tests)
+- [MEMORY](Agent-MEMORY)
 - [SECURITY](Agent-SECURITY)
 - [SYMBOLS](Agent-SYMBOLS)
 

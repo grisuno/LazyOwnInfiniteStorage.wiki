@@ -4,7 +4,7 @@
 
 These files have the most connections. Changes here have high blast radius.
 
-- [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) (score: 21.80, imported by 7 files)
+- [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) (score: 21.90, imported by 7 files)
 - [`skill_lazyown_infinitestorage/tools.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/skill_lazyown_infinitestorage/tools.py) (score: 2.50)
 - [`wsgi_app.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/wsgi_app.py) (score: 2.10)
 - [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/install.sh) (score: 0.00)

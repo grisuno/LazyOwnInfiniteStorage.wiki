@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-10-07 | 9 files | 2 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-17 | 9 files | 2 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -18,13 +18,13 @@ Open work clusters around documentation (100% file coverage), 0 security finding
 | Metric | Value |
 |--------|-------|
 | Files | 9 |
-| Symbols | 153 |
+| Symbols | 154 |
 | Resolved imports | 7 |
 | Languages | py, sh |
 | Communities | 2 |
 | Doc coverage | 100% (9/9 files) |
 | Security findings | 0 |
-| Estimated read cost | ~2182 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~2202 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -34,7 +34,7 @@ Open work clusters around documentation (100% file coverage), 0 security finding
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target readmenator_LazyOwnInfiniteStorage__2kif1pi
+readmenator query "<question>" --target LazyOwnInfiniteStorage
 ```
 
 ## Concept Wiki
@@ -46,7 +46,7 @@ readmenator query "<question>" --target readmenator_LazyOwnInfiniteStorage__2kif
 
 | File | Score |
 |------|-------|
-| [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) | 21.8 |
+| [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) | 21.9 |
 | [`tests/test_security.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_security.py) | 3.8 |
 | [`tests/test_integration.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_integration.py) | 3.6 |
 | [`tests/test_frames.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_frames.py) | 3.3 |

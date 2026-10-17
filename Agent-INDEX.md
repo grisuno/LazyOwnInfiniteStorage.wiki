@@ -3,7 +3,7 @@
 | File | Purpose | Subsystem | Symbols | Used by |
 |------|---------|-----------|---------|---------|
 | [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/install.sh) | Verificar si Python está instalado | root | 0 | 0 |
-| [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) | LazyOwnInfiniteStorage - Production-grade file-to-video encoder/decoder. | root | 78 | 7 |
+| [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) | LazyOwnInfiniteStorage - Production-grade file-to-video encoder/decoder. | root | 79 | 7 |
 | [`skill_lazyown_infinitestorage/tools.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/skill_lazyown_infinitestorage/tools.py) | MCP tools for LazyOwnInfiniteStorage integration. | misc | 5 | 0 |
 | [`tests/test_error_correction.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_error_correction.py) | Unit tests for ErrorCorrector Hamming(8,4) implementation. | tests | 10 | 0 |
 | [`tests/test_frames.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_frames.py) | Unit tests for FrameEncoder and FrameDecoder. | tests | 13 | 0 |
