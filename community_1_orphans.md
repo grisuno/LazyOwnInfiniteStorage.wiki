@@ -10,7 +10,7 @@ This community groups 1 file(s) rooted at `root` with dominant language sh (cohe
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/install.sh) | sh | utility | 0 | yes |
+| [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/install.sh) | sh | utility | 0 | yes |
 
 ## Key Symbols
 
@@ -36,4 +36,4 @@ This community groups 1 file(s) rooted at `root` with dominant language sh (cohe
 
 ## Sources
 
-- [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/install.sh)
+- [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/install.sh)

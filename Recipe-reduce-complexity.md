@@ -1,6 +1,6 @@
 # Recipe: Reduce File Complexity
 
-Target hotspot: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py)
+Target hotspot: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py)
 (complexity 1.0, centrality 1.0)
 
 1. Read dependents: `grep -n 'lazyown_infinitestorage.py' readmenator-agent/ARCHITECTURE*.md`

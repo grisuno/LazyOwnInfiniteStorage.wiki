@@ -4,28 +4,30 @@
 
 These files have the most connections. Changes here have high blast radius.
 
-- [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) (score: 21.90, imported by 7 files)
-- [`skill_lazyown_infinitestorage/tools.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/skill_lazyown_infinitestorage/tools.py) (score: 2.50)
-- [`wsgi_app.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/wsgi_app.py) (score: 2.10)
-- [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/install.sh) (score: 0.00)
+- [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) (score: 26.40, imported by 9 files)
+- [`mcp_server.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/mcp_server.py) (score: 3.30)
+- [`skill_lazyown_infinitestorage/tools.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/skill_lazyown_infinitestorage/tools.py) (score: 3.10)
+- [`wsgi_app.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/wsgi_app.py) (score: 2.10)
 
 ## Blast Radius (change impact)
 
 Editing these files can break the listed number of dependents. Run their tests after any change.
 
-- [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) -- 7 direct, 7 total dependents
+- [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) -- 9 direct, 9 total dependents
 
 ## Hotspots (complexity + centrality)
 
-- [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) -- complexity: 1.0, centrality: 1.0, combined: 1.0
-- [`skill_lazyown_infinitestorage/tools.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/skill_lazyown_infinitestorage/tools.py) -- complexity: 0.1, centrality: 0.5, combined: 0.3
-- [`wsgi_app.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/wsgi_app.py) -- complexity: 0.0, centrality: 0.1, combined: 0.1
-- [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/install.sh) -- complexity: 0.0, centrality: 0.0, combined: 0.0
+- [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) -- complexity: 1.0, centrality: 1.0, combined: 1.0
+- [`skill_lazyown_infinitestorage/tools.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/skill_lazyown_infinitestorage/tools.py) -- complexity: 0.1, centrality: 0.4, combined: 0.3
+- [`mcp_server.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/mcp_server.py) -- complexity: 0.2, centrality: 0.3, combined: 0.2
+- [`wsgi_app.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/wsgi_app.py) -- complexity: 0.0, centrality: 0.1, combined: 0.1
+- [`install.sh`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/install.sh) -- complexity: 0.0, centrality: 0.0, combined: 0.0
 
 ## Layer Violations
 
-- [`tests/test_error_correction.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_error_correction.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) (presentation): testing must not import presentation
-- [`tests/test_frames.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_frames.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) (presentation): testing must not import presentation
-- [`tests/test_integration.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_integration.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) (presentation): testing must not import presentation
-- [`tests/test_protocols.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_protocols.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) (presentation): testing must not import presentation
-- [`tests/test_security.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/tests/test_security.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py) (presentation): testing must not import presentation
+- [`tests/test_error_correction.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/tests/test_error_correction.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) (presentation): testing must not import presentation
+- [`tests/test_frames.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/tests/test_frames.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) (presentation): testing must not import presentation
+- [`tests/test_integration.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/tests/test_integration.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) (presentation): testing must not import presentation
+- [`tests/test_protocols.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/tests/test_protocols.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) (presentation): testing must not import presentation
+- [`tests/test_security.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/tests/test_security.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) (presentation): testing must not import presentation
+- [`tests/test_zip.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/tests/test_zip.py) (testing) -> [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py) (presentation): testing must not import presentation

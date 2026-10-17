@@ -15,7 +15,7 @@
   - `test_decode_nibble_all_values` (method, line 42) `def test_decode_nibble_all_values(self)`
   - `test_roundtrip_various_inputs` (method, line 49) `def test_roundtrip_various_inputs(self, data)`
   - `test_single_bit_error_per_nibble` (method, line 55) `def test_single_bit_error_per_nibble(self, nibble)`
-- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py)
+- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py)
 
 ## tests/test_frames.py
 - Doc: Unit tests for FrameEncoder and FrameDecoder.
@@ -35,7 +35,7 @@
   - `test_extract_bits_from_raw_frames_basic` (method, line 66) `def test_extract_bits_from_raw_frames_basic(self)`
   - `test_extract_bits_respects_expected_bits` (method, line 74) `def test_extract_bits_respects_expected_bits(self)`
   - `test_extract_bits_from_resized_frame` (method, line 82) `def test_extract_bits_from_resized_frame(self)`
-- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py)
+- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py)
 
 ## tests/test_integration.py
 - Doc: Integration tests for full encode/decode roundtrip and web interface.
@@ -58,7 +58,7 @@
   - `test_security_headers_present` (method, line 193) `def test_security_headers_present(self)`
   - `test_download_not_found` (method, line 199) `def test_download_not_found(self)`
   - `test_missing_file_error` (method, line 203) `def test_missing_file_error(self)`
-- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py)
+- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py)
 
 ## tests/test_protocols.py
 - Doc: Unit tests for LegacyProtocolHandler and SecureProtocolHandler.
@@ -77,7 +77,7 @@
   - `test_unpack_detects_corrupted_header` (method, line 55) `def test_unpack_detects_corrupted_header(self)`
   - `test_unpack_detects_corrupted_payload` (method, line 66) `def test_unpack_detects_corrupted_payload(self)`
   - `test_roundtrip_various_sizes` (method, line 80) `def test_roundtrip_various_sizes(self, size)`
-- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py)
+- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py)
 
 ## tests/test_security.py
 - Doc: Unit tests for LazyOwnConfig and SecurityValidator.
@@ -102,4 +102,27 @@
   - `test_sanitize_filename_fallback` (method, line 74) `def test_sanitize_filename_fallback(self)`
   - `test_validate_extension_accepts_allowed` (method, line 77) `def test_validate_extension_accepts_allowed(self)`
   - `test_validate_extension_rejects_disallowed` (method, line 81) `def test_validate_extension_rejects_disallowed(self)`
-- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/25bef4df9a2fc8b2992e11ea34360de7d6911981/lazyown_infinitestorage.py)
+- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py)
+
+## tests/test_zip.py
+- Doc: Tests for zip pipeline and security hardening in LazyOwnInfiniteStorage.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `TestZipRoundtrip` (class, line 12) `class TestZipRoundtrip`
+  - `TestZipSecurity` (class, line 67) `class TestZipSecurity`
+  - `TestEncodeOutputValidation` (class, line 100) `class TestEncodeOutputValidation`
+  - `TestSecurityValidatorUnchanged` (class, line 118) `class TestSecurityValidatorUnchanged`
+  - `setup` (method, line 16) `def setup(self)`
+  - `_make_source_dir` (method, line 20) `def _make_source_dir(self, tmpdir)`
+  - `test_zip_to_video_roundtrip_secure` (method, line 33) `def test_zip_to_video_roundtrip_secure(self)`
+  - `test_create_and_extract_zip_roundtrip` (method, line 53) `def test_create_and_extract_zip_roundtrip(self)`
+  - `setup` (method, line 71) `def setup(self)`
+  - `test_extract_zip_blocks_path_traversal` (method, line 75) `def test_extract_zip_blocks_path_traversal(self)`
+  - `test_extract_zip_blocks_uncompressed_bomb` (method, line 88) `def test_extract_zip_blocks_uncompressed_bomb(self)`
+  - `setup` (method, line 104) `def setup(self)`
+  - `test_encode_rejects_output_path_traversal` (method, line 108) `def test_encode_rejects_output_path_traversal(self)`
+  - `setup` (method, line 122) `def setup(self)`
+  - `test_rejects_traversal` (method, line 126) `def test_rejects_traversal(self)`
+  - `test_sanitizes_filename` (method, line 130) `def test_sanitizes_filename(self)`
+- Depends on: [`lazyown_infinitestorage.py`](https://github.com/grisuno/LazyOwnInfiniteStorage/blob/d4b6ed81f51453b0de338999ecb43ef93cb1273c/lazyown_infinitestorage.py)
